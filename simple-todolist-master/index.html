@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Organiza tus actividades y administra tus tareas de manera sencilla.">
+
+    <title>Mi Lista de Tareas</title>
+
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <header class="header">
+        <div class="header-content">
+            <span class="header-label">ORGANIZACIÓN PERSONAL</span>
+            <h1>Mi Lista de Tareas</h1>
+            <p>Organiza tu día, cumple tus objetivos.</p>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-container">
+
+        <section class="todo-container" aria-labelledby="section-title">
+
+            <!-- Presentación de la aplicación -->
+            <div class="section-header">
+                <div>
+                    <span class="section-label">PLANIFICACIÓN DIARIA</span>
+                    <h2 id="section-title">Mis actividades</h2>
+                    <p>Agrega y administra tus tareas pendientes.</p>
+                </div>
+
+                <div class="task-icon" aria-hidden="true">
+                    ✓
+                </div>
+            </div>
+
+            <!-- Formulario para agregar tareas -->
+            <form id="task-form" class="task-form">
+
+                <div class="form-group">
+                    <label for="new-item">Nueva tarea</label>
+
+                    <div class="input-wrapper">
+                        <input
+                            class="form-control"
+                            type="text"
+                            id="new-item"
+                            placeholder="¿Qué necesitas hacer?"
+                            autocomplete="off"
+                            maxlength="120"
+                            autofocus
+                        >
+
+                        <button type="submit" class="btn-add" id="add">
+                            <span aria-hidden="true">+</span>
+                            Agregar tarea
+                        </button>
+                    </div>
+                </div>
+
+                <p class="form-help">
+                    Escribe una actividad y agrégala a tu lista.
+                </p>
+
+            </form>
+
+            <!-- Mensajes para el usuario -->
+            <div id="message" class="message" role="status" aria-live="polite"></div>
+
+            <!-- Lista de tareas -->
+            <section class="tasks-section" aria-labelledby="list-title">
+
+                <div class="list-header">
+                    <div>
+                        <h3 id="list-title">Lista de tareas</h3>
+                        <p>Administra tus actividades pendientes.</p>
+                    </div>
+
+                    <button type="button" class="btn-clear" id="removeAll">
+                        Eliminar todas
+                    </button>
+                </div>
+
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon" aria-hidden="true">✓</div>
+                    <h4>¡Todo está organizado!</h4>
+                    <p>Aún no tienes tareas. Agrega una para comenzar.</p>
+                </div>
+
+                <ol id="mylist" class="task-list" aria-label="Tareas registradas">
+                </ol>
+
+            </section>
+
+        </section>
+
+        <!-- Pie de la aplicación -->
+        <footer class="footer">
+            <p>Mi Lista de Tareas · Organiza tu tiempo y alcanza tus objetivos.</p>
+        </footer>
+
+    </main>
+
+    <!-- Librerías y JavaScript -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
