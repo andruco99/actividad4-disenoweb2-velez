@@ -82,9 +82,7 @@ Repositorio utilizado como base:
 
 https://github.com/ahmnouira/simple-todolist
 
-## Autor
 
-Andrés Vélez Ardaya
 
 Proyecto académico desarrollado para la materia correspondiente, con el objetivo de aplicar conocimientos de HTML5, CSS3, JavaScript y jQuery.
 
