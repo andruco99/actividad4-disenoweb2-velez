@@ -87,6 +87,16 @@ https://github.com/ahmnouira/simple-todolist
 Proyecto académico desarrollado para la materia correspondiente, con el objetivo de aplicar conocimientos de HTML5, CSS3, JavaScript y jQuery.
 
 
+## Dificultades encontradas
+
+- Entender la estructura del código original antes de modificarlo. Se resolvió revisando cada archivo por separado y probando los cambios poco a poco.
+- Evitar que las tareas se perdieran al recargar la página. Se resolvió guardándolas con localStorage.
+- Adaptar el diseño a pantallas pequeñas. Se resolvió usando media queries.
+
+## Versión de jQuery
+
+jQuery 3.7.1 (cargado desde la CDN de Google).
+
 ## Autor
 
-Proyecto modificado por andruco99 como parte de una práctica de desarrollo web.
+Andrés Vélez Ardaya
