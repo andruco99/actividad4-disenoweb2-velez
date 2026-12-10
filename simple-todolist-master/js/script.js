@@ -1,4 +1,3 @@
-
 $(document).ready(function () {
 
     // Clave para guardar las tareas en el navegador
@@ -46,7 +45,7 @@ $(document).ready(function () {
 
         $("#task-counter").text(
             total + (total === 1 ? " tarea registrada" : " tareas registradas") +
-            " · " + pendientes + " pendientes"
+            " · " + pendientes + (pendientes === 1 ? " pendiente" : " pendientes")
         );
 
         // Mostrar u ocultar el botón de eliminar todas
